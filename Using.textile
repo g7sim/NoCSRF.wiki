@@ -37,15 +37,15 @@ require_once('nocsrf.php');
 Generate CSRF token to use in form hidden field
 $token = NoCSRF::generate( 'csrf_token' );
 <hr>
-<pre class="brush: php">// And finally put this token in a hidden field of your form :
+3.// And finally put this token in a hidden field of your form :
 
 <form name="csrf_form" action="#" method="post">
 	<input type="hidden" name="csrf_token" value="<?php echo $token; ?>">
 	...Other form inputs...
     <input type="submit" value="Send form">
-</form></pre>
+</form>
 <hr>
-Now that you have the client side token generation written, all you have to do to check the token validity is use the NoCSRF::check() method before parsing your form's inputs.
+3. Now that you have the client side token generation written, all you have to do to check the token validity is use the NoCSRF::check() method before parsing your form's inputs.
 
 try
 {
